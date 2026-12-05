@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoundWave - My Love for Music</title>
+<link rel="stylesheet" href="brian.css">
+</head>
+<body>
+
+<header>
+  <h1>Sound<span>Wave</span> 🎵</h1>
+  <nav><a href="#playlist">Playlist</a><a href="#instruments">Instruments</a><a href="#quiz">Quiz</a></nav>
+  <button id="themeBtn">🌙 Dark Mode</button>
+</header>
+
+<div class="hero">
+  <h2>Music Is My <em>Happy Place</em></h2>
+  <p>Hi,my name is Brian. I'm a music lover. I listen to music when I study, when I travel, and when I need motivation. This website is my personal space to share my favourite songs, genres and instruments.</p>
+  <a class="btn" href="#playlist">Explore My Playlist ↓</a>
+  <p style="margin-top:15px;">❤️ Total Likes: <b id="totalLikes">0</b> | 🎧 Songs Shown: <b id="songCount">0</b></p>
+</div>
+
+<section>
+  <h3>Why I Love Music</h3>
+  <div class="grid">
+    <div class="card"><h4>🎤 It Expresses Feelings</h4><p>When words fail, a song says it. Afrobeat makes me happy, R&B helps me relax, Gospel gives me peace.</p></div>
+    <div class="card"><h4>🌍 It Connects People</h4><p>Music crosses language and culture. I share playlists with friends and we discover new artists together.</p></div>
+    <div class="card"><h4>🎹 It Inspires Creativity</h4><p>Listening to different beats inspires me to write, code and dream bigger. Every song is a new idea.</p></div>
+  </div>
+</section>
+
+<section id="playlist">
+  <h3>My Playlist</h3>
+  <div style="margin-bottom:15px;">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Afrobeat">Afrobeat</button>
+    <button class="filter-btn" data-filter="R&B">R&B</button>
+    <button class="filter-btn" data-filter="Gospel">Gospel</button>
+    <button class="filter-btn" data-filter="Hip-Hop">Hip-Hop</button>
+  </div>
+  <div id="songList"></div>
+</section>
+
+<section id="instruments">
+  <h3>Instrument Explorer - Click One</h3>
+  <div class="grid">
+    <button class="card" onclick="showInstrument('piano')">🎹 Piano</button>
+    <button class="card" onclick="showInstrument('guitar')">🎸 Guitar</button>
+    <button class="card" onclick="showInstrument('drums')">🥁 Drums</button>
+    <button class="card" onclick="showInstrument('voice')">🎤 Voice / Vocals</button>
+  </div>
+  <div id="instrumentInfo">Click an instrument above to learn about it!</div>
+</section>
+
+<section id="quiz">
+  <h3>Quick Music Quiz - Test Yourself!</h3>
+  <div class="card">
+    <div class="quiz-q"><b>1. How many notes are in a major scale?</b>
+      <button onclick="checkAnswer(this, true)">7 notes</button>
+      <button onclick="checkAnswer(this, false)">5 notes</button>
+      <button onclick="checkAnswer(this, false)">12 notes</button>
+    </div>
+    <div class="quiz-q"><b>2. Which genre is Burna Boy famous for?</b>
+      <button onclick="checkAnswer(this, false)">Country</button>
+      <button onclick="checkAnswer(this, true)">Afrobeat / Afrofusion</button>
+      <button onclick="checkAnswer(this, false)">Classical</button>
+    </div>
+    <div class="quiz-q"><b>3. What does BPM mean in music?</b>
+      <button onclick="checkAnswer(this, true)">Beats Per Minute</button>
+      <button onclick="checkAnswer(this, false)">Best Piano Music</button>
+    </div>
+    <p id="quizResult"><b>Score: 0 / 3</b></p>
+    <button class="btn" onclick="resetQuiz()">Reset Quiz</button>
+  </div>
+</section>
+
+<footer><p>Created by Brian Otieno Okuku  | SoundWave © 2026</p></footer>
+<script src="brian.js"></script>
+</body>
+</html>

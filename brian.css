@@ -1,0 +1,37 @@
+/* ===== 1. COLOR SCHEME & BASE LAYOUT ===== */
+:root{
+  --purple:#2a1052; --purple2:#4c1d95; --orange:#ff7a18;
+  --light:#fff7ed; --card:#ffffff; --text:#1e1b2e;
+}
+body.dark{ --light:#171126; --card:#241a3d; --text:#f5f0ff; }
+*{margin:0; padding:0; box-sizing:border-box; font-family:Arial, Helvetica, sans-serif;}
+body{background:var(--light); color:var(--text); transition:0.3s;}
+header{background:var(--purple); color:white; padding:18px 5%; display:flex; justify-content:space-between; align-items:center;}
+header h1 span{color:var(--orange);}
+header button{background:var(--orange); border:none; padding:9px 16px; border-radius:20px; cursor:pointer; font-weight:bold;}
+nav a{color:white; text-decoration:none; margin:0 10px; font-weight:bold;}
+
+/* ===== 2. HERO & SECTIONS ===== */
+.hero{background:linear-gradient(90deg,var(--purple),var(--purple2)); color:white; padding:55px 5%; text-align:center;}
+.hero h2{font-size:2.6rem; margin-bottom:10px;}
+.hero h2 em{color:var(--orange); font-style:normal;}
+.hero p{max-width:650px; margin:10px auto 20px; line-height:1.6;}
+.btn{background:var(--orange); color:white; padding:12px 22px; border-radius:25px; text-decoration:none; display:inline-block; font-weight:bold;}
+section{padding:40px 5%; max-width:1100px; margin:auto;}
+h3{font-size:1.8rem; margin-bottom:15px; border-left:6px solid var(--orange); padding-left:10px;}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px;}
+.card{background:var(--card); padding:20px; border-radius:16px; box-shadow:0 4px 14px rgba(0,0,0,0.08);}
+.card h4{margin-bottom:8px;} .card p{line-height:1.5; font-size:0.95rem;}
+
+/* ===== 3. PLAYLIST & INTERACTIVE CONTROLS ===== */
+.controls{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px;}
+input, select{padding:11px; border-radius:10px; border:1px solid #ccc; flex:1; min-width:180px;}
+.filter-btn{padding:10px 16px; border-radius:20px; border:1px solid var(--purple); background:white; cursor:pointer;}
+.filter-btn.active{background:var(--purple); color:white;}
+.song{display:flex; justify-content:space-between; align-items:center; background:var(--card); padding:14px 16px; border-radius:12px; margin-bottom:10px; box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+.like-btn{border:none; background:#ffe8d6; padding:8px 14px; border-radius:20px; cursor:pointer;}
+.like-btn.liked{background:var(--orange); color:white;}
+#instrumentInfo{background:var(--card); padding:20px; border-radius:14px; margin-top:15px; line-height:1.6;}
+.quiz-q{margin-bottom:18px;} .quiz-q button{display:block; width:100%; text-align:left; padding:11px; margin:6px 0; border-radius:10px; border:1px solid #ccc; cursor:pointer; background:var(--card); color:var(--text);}
+.quiz-q button:hover{background:#f0e6ff;}
+footer{background:var(--purple); color:white; text-align:center; padding:20px; margin-top:20px;}
